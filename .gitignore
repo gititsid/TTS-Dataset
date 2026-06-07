@@ -1,0 +1,22 @@
+# Environments
+.env
+.venv/
+env/
+__pycache__/
+
+# Large dataset files and intermediate processing artifacts
+data/raw/
+data/wav/
+data/chunks/
+data/processed/
+data/batch_outputs/
+data/*.wav
+data/*.mp3
+data/*.jsonl
+data/*.json
+
+# OS generated files
+.DS_Store
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
